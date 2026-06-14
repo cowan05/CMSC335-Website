@@ -1,0 +1,49 @@
+
+ :root {
+    --my-size: 1rem;
+    --my-colors: var(--violet), var(--pink), var(--yellow);
+}
+
+body{
+    background-color:var(--my-colors, pink);
+    background-image: url(airplane.jpeg);
+    background-position: top; /* try center, top, right, bottom, left */
+    background-size:cover; /* try cover, auto auto */
+
+    background-attachment: scroll; /* try scroll */
+    text-align: center;
+}
+
+
+.seqstyle{
+    color:var(--my-colors, violet);
+}
+
+p{
+    font-size: var(--my-size);
+}
+
+
+
+table, td, th {
+
+    border:dashed purple;
+    border-collapse: separate;
+}
+
+th {
+    background-color: lightblue;
+}
+
+tr:nth-child(even) {
+    background-color: forestgreen;
+}
+
+tr:nth-child(odd) {
+    background-color: teal ;
+}
+
+
+
+
+
